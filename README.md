@@ -233,7 +233,7 @@ Then navigate through the notebooks in the order listed above.
 ## 👥 Authors
 
 - **Muhammad Fahad Hussain Rana** 
-- **Yaman Tariq** (FA23-BCS-168)
+- **Yaman Tariq** 
 
 ## 📄 License
 
