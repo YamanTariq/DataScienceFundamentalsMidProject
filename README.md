@@ -232,8 +232,8 @@ Then navigate through the notebooks in the order listed above.
 
 ## 👥 Authors
 
-- **Muhammad Fahad Hussain Rana** (FA23-BCS-107) - Lead Developer
-- **Yaman Tariq** (FA23-BCS-168) - Contributor
+- **Muhammad Fahad Hussain Rana** 
+- **Yaman Tariq** (FA23-BCS-168)
 
 ## 📄 License
 
